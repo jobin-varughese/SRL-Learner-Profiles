@@ -96,7 +96,7 @@ If you use this code or the toy dataset in a paper, please cite the accompanying
 Example BibTeX (replace placeholders):
 
 ```bibtex
-@article{kwon2026submission,
+@article{AUTH2026submission,
 	title={TITLE},
 	author={Author, [Your Given Name] and Coauthor, [Coauthor Given Name]},
 	journal={arXiv preprint arXiv:YYYY.NNNNN},
